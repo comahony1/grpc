@@ -1,8 +1,8 @@
 {
   "workflow": "product",
   "version": 2,
-  "current": "requirements",
-  "revision": 0,
+  "current": "requirements_review",
+  "revision": 1,
   "owner": "unassigned",
   "baseline": null
 }

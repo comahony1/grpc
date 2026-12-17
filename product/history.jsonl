@@ -1,1 +1,2 @@
 
+{"from": "requirements", "to": "requirements_review", "revision": 1, "artifact": "specification.md", "sha256": "dff7f934ec695ed6f48de86828f08b1dbce90cec6a0a617b8bbf52216a4cb577", "note": "Analyst coverage review passed. Awaiting human approval."}
