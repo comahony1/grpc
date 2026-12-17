@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "initial": "design",
+  "transitions": [
+    {
+      "source": "design",
+      "target": "design_review",
+      "agent": "architect",
+      "artifact": "design.md"
+    },
+    {
+      "source": "design_review",
+      "target": "planning",
+      "approval": "design.md"
+    },
+    {
+      "source": "design_review",
+      "target": "design"
+    },
+    {
+      "source": "planning",
+      "target": "implementation",
+      "agent": "planner",
+      "artifact": "plan.md"
+    },
+    {
+      "source": "planning",
+      "target": "planning"
+    },
+    {
+      "source": "implementation",
+      "target": "testing",
+      "agent": "developer",
+      "artifact": "implementation.md"
+    },
+    {
+      "source": "implementation",
+      "target": "implementation"
+    },
+    {
+      "source": "testing",
+      "target": "security",
+      "agent": "tester",
+      "artifact": "test-report.md"
+    },
+    {
+      "source": "testing",
+      "target": "testing"
+    },
+    {
+      "source": "security",
+      "target": "review",
+      "agent": "security",
+      "artifact": "security.md"
+    },
+    {
+      "source": "security",
+      "target": "security"
+    },
+    {
+      "source": "review",
+      "target": "documentation",
+      "agent": "reviewer",
+      "artifact": "review.md"
+    },
+    {
+      "source": "review",
+      "target": "review"
+    },
+    {
+      "source": "documentation",
+      "target": "release",
+      "agent": "documenter",
+      "artifact": "documentation.md"
+    },
+    {
+      "source": "documentation",
+      "target": "documentation"
+    },
+    {
+      "source": "release",
+      "target": "release_review",
+      "agent": "release",
+      "artifact": "release.md"
+    },
+    {
+      "source": "release_review",
+      "target": "complete",
+      "approval": "release.md"
+    },
+    {
+      "source": "release_review",
+      "target": "release"
+    }
+  ]
+}

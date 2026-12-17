@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "initial": "requirements",
+  "transitions": [
+    {
+      "source": "requirements",
+      "target": "requirements_review",
+      "agent": "analyst",
+      "artifact": "specification.md"
+    },
+    {
+      "source": "requirements_review",
+      "target": "architecture",
+      "approval": "specification.md"
+    },
+    {
+      "source": "requirements_review",
+      "target": "requirements"
+    },
+    {
+      "source": "architecture",
+      "target": "architecture_review",
+      "agent": "architect",
+      "artifact": "design.md"
+    },
+    {
+      "source": "architecture_review",
+      "target": "decomposition",
+      "approval": "design.md"
+    },
+    {
+      "source": "architecture_review",
+      "target": "architecture"
+    },
+    {
+      "source": "decomposition",
+      "target": "decomposition_review",
+      "agent": "planner",
+      "artifact": "plan.md"
+    },
+    {
+      "source": "decomposition_review",
+      "target": "feature_delivery",
+      "approval": "plan.md"
+    },
+    {
+      "source": "decomposition_review",
+      "target": "decomposition"
+    },
+    {
+      "source": "integration",
+      "target": "security",
+      "agent": "tester",
+      "artifact": "test-report.md"
+    },
+    {
+      "source": "integration",
+      "target": "integration"
+    },
+    {
+      "source": "security",
+      "target": "review",
+      "agent": "security",
+      "artifact": "security.md"
+    },
+    {
+      "source": "security",
+      "target": "security"
+    },
+    {
+      "source": "review",
+      "target": "documentation",
+      "agent": "reviewer",
+      "artifact": "review.md"
+    },
+    {
+      "source": "review",
+      "target": "review"
+    },
+    {
+      "source": "documentation",
+      "target": "release",
+      "agent": "documenter",
+      "artifact": "documentation.md"
+    },
+    {
+      "source": "documentation",
+      "target": "documentation"
+    },
+    {
+      "source": "release",
+      "target": "release_review",
+      "agent": "release",
+      "artifact": "release.md"
+    },
+    {
+      "source": "release_review",
+      "target": "complete",
+      "approval": "release.md"
+    },
+    {
+      "source": "release_review",
+      "target": "release"
+    },
+    {
+      "source": "feature_delivery",
+      "target": "integration",
+      "condition": "all_features_merged"
+    }
+  ]
+}

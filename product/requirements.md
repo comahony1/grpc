@@ -1,0 +1,2 @@
+# Example: reactive file ingestion
+R1 Accept files through authenticated REST API. R2 Process asynchronously and publish records to Kafka. R3 Expose processing status. R4 Prevent duplicate processing. N1 Bound memory under load. N2 Recover from broker failure. N3 Trace requests without logging file contents. Clarify throughput, file size, retention, auth and recovery objectives before approval. Optional profile: Java. Replace this example for your own product.

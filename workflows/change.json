@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "initial": "impact",
+  "transitions": [
+    {
+      "source": "impact",
+      "target": "impact_review",
+      "agent": "analyst",
+      "artifact": "specification.md"
+    },
+    {
+      "source": "impact_review",
+      "target": "design",
+      "approval": "specification.md"
+    },
+    {
+      "source": "impact_review",
+      "target": "impact"
+    },
+    {
+      "source": "design",
+      "target": "design_review",
+      "agent": "architect",
+      "artifact": "design.md"
+    },
+    {
+      "source": "design_review",
+      "target": "planning",
+      "approval": "design.md"
+    },
+    {
+      "source": "design_review",
+      "target": "design"
+    },
+    {
+      "source": "planning",
+      "target": "planning_review",
+      "agent": "planner",
+      "artifact": "plan.md"
+    },
+    {
+      "source": "planning_review",
+      "target": "complete",
+      "approval": "plan.md"
+    },
+    {
+      "source": "planning_review",
+      "target": "planning"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Optional Java profile
+Use approved Java/Spring versions; Maven or Gradle wrapper. Prefer constructor injection, explicit boundaries and immutable DTOs. For WebFlux avoid blocking event loops; use bounded concurrency, backpressure and timeouts. Test with JUnit, Reactor StepVerifier and approved integration tooling. Kafka: document keys, ordering, retries, idempotency, offset/ack semantics and DLQ policy. Never promise exactly-once across external systems without evidence.
